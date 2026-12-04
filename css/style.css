@@ -329,7 +329,7 @@ button, input, textarea, select {
 
 /* Bouton Primaire (Gold Royal Satiné) */
 .btn-primary,
-.btn-appointment {
+.btn-appointment:where(:not(.btn-secondary)) {
   background: linear-gradient(135deg, var(--gold-500) 0%, var(--gold-600) 100%);
   color: var(--navy-950);
   font-weight: 700;
@@ -338,7 +338,7 @@ button, input, textarea, select {
 }
 
 .btn-primary:hover,
-.btn-appointment:hover {
+.btn-appointment:where(:not(.btn-secondary)):hover {
   background: linear-gradient(135deg, var(--gold-400) 0%, var(--gold-500) 100%);
   color: var(--navy-950);
   transform: translateY(-2px);
@@ -346,7 +346,7 @@ button, input, textarea, select {
 }
 
 .btn-primary:active,
-.btn-appointment:active {
+.btn-appointment:where(:not(.btn-secondary)):active {
   transform: translateY(0);
   box-shadow: 0 2px 8px rgba(212, 175, 55, 0.3);
 }
@@ -625,7 +625,8 @@ button, input, textarea, select {
   backdrop-filter: blur(6px);
 }
 
-.slide-content h1 {
+.slide-content h1,
+.slide-content h2 {
   color: var(--white);
   font-size: var(--fs-h1);
   font-weight: 800;
@@ -2186,7 +2187,7 @@ body {
 }
 
 .btn-primary,
-.btn-appointment,
+.btn-appointment:where(:not(.btn-secondary)),
 .btn-nav-appointment {
   background: var(--gold-500);
   color: var(--navy-950);
@@ -2194,7 +2195,7 @@ body {
 }
 
 .btn-primary:hover,
-.btn-appointment:hover,
+.btn-appointment:where(:not(.btn-secondary)):hover,
 .btn-nav-appointment:hover {
   background: var(--gold-400);
   color: var(--navy-950);
